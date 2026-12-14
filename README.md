@@ -1,3 +1,4 @@
+
 <p align="center">
   <img width="100%" src="https://github.com/user-attachments/assets/eeef69d8-9614-4fc8-9948-0974f0d8a033" alt="Spider Lily Banner" />
 </p>
@@ -30,3 +31,8 @@
 *Last Edited on 14 / 12 / 26*
 
 <br clear="right"/>
+
+<p align="center">
+  <img width="100%" alt="IMG_4314" src="https://github.com/user-attachments/assets/f7789c37-97a9-42ab-9555-20918dcc2143" />
+</p>
+
