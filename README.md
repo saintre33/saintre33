@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**saintre33/saintre33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" width="320" src="https://github.com/user-attachments/assets/64e5770e-4ec9-4b33-8613-3c25859ab4d1" alt="Saint Royal Version" />
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Introducing my oc - SAINT (royal-version)
+
+**Basic info:** 23, 6'6  
+**Likes:** gold, jewels (white/clear diamond specific)  
+*#propose with a massive diamond ring, he'd cry and accepts it lol*
+
+**Dislikes:** squid dishes  
+*#ew..He thinks they're slimy and unpleasant.*  
+*#Any further adjustments to his preference is to be revealed in rps#*
+
+<p align="center">v Silly detail v</p>
+
+**Personality w/ his potential/lovers!:** *he's a needy, touchy, clingy, pathetic little man (depending on how desperately in love he is)*  
+**Top of bottom?:** submissive top
+
+**Ask before shipping! A good story comes from good communication🤍**  
+*Last Edited on 14 / 12 / 26*
+
+<br clear="right"/>
