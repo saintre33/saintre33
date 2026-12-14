@@ -1,4 +1,7 @@
-<img width="600" height="300" alt="ScreenRecording_12-14-256920-30-50_1-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/eeef69d8-9614-4fc8-9948-0974f0d8a033" />
+<p align="center">
+  <img width="100%" src="https://github.com/user-attachments/assets/eeef69d8-9614-4fc8-9948-0974f0d8a033" alt="Spider Lily Banner" />
+</p>
+
 
 
 
