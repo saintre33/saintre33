@@ -24,11 +24,8 @@
 
 <p align="center">v Silly detail v</p>
 
-**Personality w/ his potential/lovers!:** *he's a needy, touchy, clingy, pathetic little man (depending on how desperately in love he is)*  
-**Top of bottom?:** submissive top
-
-**Ask before shipping! A good story comes from good communication🤍**  
-*Last Edited on 14 / 12 / 26*
+**🤍**  
+*Last Edited on 15 / 12 / 26*
 
 <br clear="right"/>
 
