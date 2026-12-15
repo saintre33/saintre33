@@ -13,12 +13,8 @@
   <sub><i>recognize this helmet? Shhh it’s our secret 👅</i></sub>
 </p>
 
+<img align="right" width="49%" src="https://github.com/user-attachments/assets/e7de06e0-cf63-437d-b7a8-ba84ce3756fb" alt="Saint Royal Version" />
 
-
-
-
-
-<img align="right" width="49%" src="https://github.com/user-attachments/assets/64e5770e-4ec9-4b33-8613-3c25859ab4d1" alt="Saint Royal Version" />
 
 
 
