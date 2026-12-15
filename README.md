@@ -12,7 +12,7 @@
 
 
 
-### Introducing my oc - SAINT (royal-version)
+### oc - SAINT (royal-version)
 
 **Basic info:** 23, 6'6  
 **Likes:** gold, jewels (white/clear diamond specific)  
