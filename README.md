@@ -13,7 +13,7 @@
 ### oc - SAINT (royal-version)
 
 **Basic info:** 23, 6'6  
-**Likes:** gold, jewels (white/clear diamond specific)  
+**Likes:** gold, jewels (white/clear diamond specific), hair play,
 *#propose with a massive diamond ring, he'd cry and accepts it lol*
 
 **Dislikes:** squid dishes  
