@@ -8,7 +8,7 @@
 
 
 
-<img align="right" width="320" src="https://github.com/user-attachments/assets/64e5770e-4ec9-4b33-8613-3c25859ab4d1" alt="Saint Royal Version" />
+<img align="right" width="45%" src="https://github.com/user-attachments/assets/64e5770e-4ec9-4b33-8613-3c25859ab4d1" alt="Saint Royal Version" />
 
 
 
