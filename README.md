@@ -6,8 +6,9 @@
 <h3 align="center"><b>things I'm into</b></h3>
 
 <p align="center">
-  <img width="100%" alt="IMG_4343" src="https://github.com/user-attachments/assets/35f1f471-9b12-4a7c-8d51-01970b3c6931" />
+  <img width="100%" alt="IMG_4344" src="https://github.com/user-attachments/assets/09eaf826-0daf-4182-88a6-6dba3a1c3c47" />
 </p>
+
 
 <p align="center">
   <sub><i>recognize this helmet? Shhh it’s our secret 👅</i></sub>
